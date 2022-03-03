@@ -9,15 +9,16 @@ Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
 Registreerimata kasutaja
 * Postituse lugemine
+* Uudiste filtreerimine
 
 Registreeritud kasutaja
 * Postituse lugemine
 * Kommentaar
 * Uudiste filtreerimine
+* Postituse reageerimine
 
 Tellija
-* Postituse reageerimine
-* Kõikidele uudistele ligipääs
+* Ligipääs uudistele täismahus
 
 Autor
 * Loob artikli
