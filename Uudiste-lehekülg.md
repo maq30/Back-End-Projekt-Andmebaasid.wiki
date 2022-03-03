@@ -44,7 +44,7 @@ Admin
 
 Andmebaas
 
-![e2758308b27415928b08ec1b8657c731](https://user-images.githubusercontent.com/25648602/156525168-86867a02-394a-4dea-95cd-4f1ddea3bb08.png)
+![image](https://user-images.githubusercontent.com/91656650/156531258-ff9fcae6-f828-4cf9-96d2-dbccacd4258b.png)
 
 
 
@@ -67,5 +67,6 @@ Töötjate ankeet programmis:
 
 * Kategooria: Sport
 * Nimi: 010
+
 
 
