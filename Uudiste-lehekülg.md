@@ -27,12 +27,15 @@ Autor
 Admin
 * Haldab süsteemi kasutajaid
 
-**Use Case Diagram**
+
 
 ### Andmemudel:
 
 ![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
 
+CRUD - Create / read / update / delete
+
+Use Case Diagram
 
 ### Tahvlisodi:
 
