@@ -1,12 +1,31 @@
 Welcome to the Back-End-Projekt-Andmebaasid wiki!
 
-Team 7 Projekt Andmebaasid - Instagram
+Team 7 Projekt Andmebaasid - Uudiste lehekülg
 Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
 
 Andmemudel FigJam: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
 
 
-Uudiste lehekülg
+**Süsteemikasutajad - Admin / Kasutaja / Tellija / Autor**
+Funktsioonid
+Kasutaja
+* Postitus
+* Kommentaar
+* Uudiste filtreerimine
+
+Tellija
+* Postituse reageerimine
+* Kõikidele uudistele ligipääs
+
+Autor
+* Loob artikli
+* Artikli ülevaade
+
+![Andmemudel drawio](https://user-images.githubusercontent.com/25648602/156519376-3bfbfef4-ff26-4ae9-ac81-8bd65cc2351d.png)
+
+CRUD - Create / read / update / delete
+
+(UC) - Use Case diagram
 
 
