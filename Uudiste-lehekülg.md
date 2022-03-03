@@ -29,3 +29,24 @@ CRUD - Create / read / update / delete
 (UC) - Use Case diagram
 
 
+Kasutaja tegevus (Otsingusse sisestatavad andmed):
+
+Valib uudise
+
+
+Süsteemi reaktsioon (Otsingu tulemus):
+
+Nimekiri uudistest
+
+
+Töötjate ankeet programmis:
+
+Nimi: Mati Maasikas
+Kood: 384574389202
+Kategooria: 010
+Oskus: 
+
+* Kategooria: Sport
+* Nimi: 010
+
+
