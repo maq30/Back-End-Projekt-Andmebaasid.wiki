@@ -15,7 +15,7 @@ Registreerimata kasutaja
 * Postituse lugemine
 
 Registreeritud Kasutaja
-* Postitus
+* Postituse lugemine
 * Kommentaar
 * Uudiste filtreerimine
 
