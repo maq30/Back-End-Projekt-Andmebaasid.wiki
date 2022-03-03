@@ -37,12 +37,12 @@ Admin
 
 Kasutaja tegevus (Otsingusse sisestatavad andmed):
 
-Valib uudise
+* Valib uudise
 
 
 Süsteemi reaktsioon (Otsingu tulemus):
 
-Nimekiri uudistest
+* Nimekiri uudistest
 
 
 Töötjate ankeet programmis:
