@@ -57,16 +57,13 @@ Süsteemi reaktsioon (Otsingu tulemus):
 
 * Nimekiri uudistest
 
-
-Töötjate ankeet programmis:
+Kasutaja info programmis:
 
 * Nimi: Mati Maasikas
 * Kood: 384574389202
 * Kategooria: 010
 * Oskus: 
-
 * Kategooria: Sport
-* Nimi: 010
 
 
 
