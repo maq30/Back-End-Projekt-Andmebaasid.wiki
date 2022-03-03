@@ -10,6 +10,7 @@ Andmemudel FigJam: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node
 **Süsteemikasutajad - Admin / Kasutaja / Tellija / Autor**
 
 Funktsioonid
+
 Kasutaja
 * Postitus
 * Kommentaar
