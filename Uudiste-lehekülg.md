@@ -24,6 +24,10 @@ Autor
 * Loob artikli
 * Artikli ülevaade
 
+Admin
+* Haldab süsteemi kasutajaid
+
+
 ![Andmemudel drawio](https://user-images.githubusercontent.com/25648602/156519376-3bfbfef4-ff26-4ae9-ac81-8bd65cc2351d.png)
 
 CRUD - Create / read / update / delete
