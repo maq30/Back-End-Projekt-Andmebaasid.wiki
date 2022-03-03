@@ -30,13 +30,16 @@ Autor
 Admin
 * Haldab süsteemi kasutajaid
 
-**Use Case Diagram**
 
-![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
-
+**Tahvlisodi**
 
 
 ![IMG_20220302_162500](https://user-images.githubusercontent.com/25648602/156523305-ca56446b-618c-4a3e-919d-5ebe6d3d964c.jpg)
+
+
+**Use Case Diagram**
+
+![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
 
 
 Andmebaas
