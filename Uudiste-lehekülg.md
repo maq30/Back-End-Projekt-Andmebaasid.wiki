@@ -29,7 +29,7 @@ Admin
 
 **Use Case Diagram**
 
-![Andmemudel drawio](https://user-images.githubusercontent.com/25648602/156519376-3bfbfef4-ff26-4ae9-ac81-8bd65cc2351d.png)
+![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
 
 
 
