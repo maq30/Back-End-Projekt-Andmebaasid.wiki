@@ -29,6 +29,8 @@ Admin
 
 **Use Case Diagram**
 
+### Andmemudel:
+
 ![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
 
 
@@ -38,7 +40,7 @@ Admin
 ![IMG_20220302_162500](https://user-images.githubusercontent.com/25648602/156523305-ca56446b-618c-4a3e-919d-5ebe6d3d964c.jpg)
 
 
-## **Andmebaas**:
+## **Andmebaasimudel**:
 
 ![image](https://user-images.githubusercontent.com/91656650/156531258-ff9fcae6-f828-4cf9-96d2-dbccacd4258b.png)
 
