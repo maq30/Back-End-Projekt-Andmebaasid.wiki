@@ -31,7 +31,8 @@ Admin
 
 ### Andmemudel:
 
-![Andmemudel drawio (5)](https://user-images.githubusercontent.com/25648602/156554173-fb71bae9-519c-4d54-9472-cfe7eb9597a9.png)
+
+![Andmemudel drawio (6)](https://user-images.githubusercontent.com/25648602/156565294-f6f5d046-2010-4ce0-8830-adc5eaf1cfad.png)
 
 
 CRUD - Create / read / update / delete
