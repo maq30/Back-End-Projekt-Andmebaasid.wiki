@@ -14,7 +14,7 @@ Funktsioonid
 Registreerimata kasutaja
 * Postituse lugemine
 
-Registreeritud Kasutaja
+Registreeritud kasutaja
 * Postituse lugemine
 * Kommentaar
 * Uudiste filtreerimine
