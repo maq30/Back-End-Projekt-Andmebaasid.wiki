@@ -11,7 +11,10 @@ Andmemudel FigJam: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node
 
 Funktsioonid
 
-Kasutaja
+Registreerimata kasutaja
+* Postituse lugemine
+
+Registreeritud Kasutaja
 * Postitus
 * Kommentaar
 * Uudiste filtreerimine
