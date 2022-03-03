@@ -5,7 +5,7 @@ Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
 ## **Funktsioonid:**
 
-**Süsteemikasutajad - Admin / Kasutaja / Tellija / Autor**
+**Süsteemikasutajad - Admin / Registreerimata  kasutaja / Registreeritud kasutaja / Tellija / Autor**
 
 Registreerimata kasutaja
 * Postituse lugemine
