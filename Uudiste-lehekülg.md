@@ -4,12 +4,12 @@ Team 7 Projekt Andmebaasid - Uudiste lehekülg
 Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
 
-Andmemudel FigJam: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
+## Andmemudel FigJam: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
 
 
 **Süsteemikasutajad - Admin / Kasutaja / Tellija / Autor**
 
-Funktsioonid
+## **Funktsioonid:**
 
 Registreerimata kasutaja
 * Postituse lugemine
@@ -42,7 +42,7 @@ Admin
 ![Andmemudel drawio (2)](https://user-images.githubusercontent.com/25648602/156527927-d95bbb63-0679-4d52-9b4f-57d7f7080f01.png)
 
 
-Andmebaas
+## **Andmebaas**:
 
 ![image](https://user-images.githubusercontent.com/91656650/156531258-ff9fcae6-f828-4cf9-96d2-dbccacd4258b.png)
 
