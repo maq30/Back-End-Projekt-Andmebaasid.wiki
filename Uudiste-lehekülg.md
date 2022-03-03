@@ -3,10 +3,9 @@ Welcome to the Back-End-Projekt-Andmebaasid wiki!
 Team 7 Projekt Andmebaasid - Uudiste lehekülg
 Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
+## **Funktsioonid:**
 
 **Süsteemikasutajad - Admin / Kasutaja / Tellija / Autor**
-
-## **Funktsioonid:**
 
 Registreerimata kasutaja
 * Postituse lugemine
