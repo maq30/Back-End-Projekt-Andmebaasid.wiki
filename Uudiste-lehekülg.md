@@ -47,7 +47,8 @@ Use Case Diagram
 
 ## **Andmebaasimudel**:
 
-![image](https://user-images.githubusercontent.com/91656650/156531258-ff9fcae6-f828-4cf9-96d2-dbccacd4258b.png)
+![Andmebaas](https://user-images.githubusercontent.com/25648602/156713393-c572e699-44d9-497b-8d86-74250df0c60d.png)
+
 
 Figma link: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
 
