@@ -39,9 +39,7 @@ Admin
 ![Andmemudel drawio (6)](https://user-images.githubusercontent.com/25648602/156565294-f6f5d046-2010-4ce0-8830-adc5eaf1cfad.png)
 
 
-CRUD - Create / read / update / delete
 
-Use Case Diagram
 
 ### Tahvlisodi:
 
@@ -53,7 +51,8 @@ Use Case Diagram
 
 ## **Andmebaasimudel**:
 
-![Andmebaas](https://user-images.githubusercontent.com/25648602/156713393-c572e699-44d9-497b-8d86-74250df0c60d.png)
+
+![Andmebaasupdated](https://user-images.githubusercontent.com/25648602/156734890-eee319ce-4390-4c4d-be40-b6ffad461a31.png)
 
 
 Figma link: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
