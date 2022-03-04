@@ -35,8 +35,7 @@ Admin
 
 ### Kasutajalugu (User Story):
 
-
-![Andmemudel drawio (6)](https://user-images.githubusercontent.com/25648602/156565294-f6f5d046-2010-4ce0-8830-adc5eaf1cfad.png)
+![Andmemudel drawio (7)](https://user-images.githubusercontent.com/25648602/156743061-2a787937-469d-44a2-994f-1503ecde17f6.png)
 
 
 
