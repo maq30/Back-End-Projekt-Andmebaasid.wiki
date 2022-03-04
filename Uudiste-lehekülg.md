@@ -56,22 +56,9 @@ Admin
 
 Figma link: https://www.figma.com/file/QMgz5XswUKdP5mO5uiVXxb/FigJam?node-id=0%3A1
 
-Kasutaja tegevus (Otsingusse sisestatavad andmed):
-
-* Valib uudise
 
 
-Süsteemi reaktsioon (Otsingu tulemus):
 
-* Nimekiri uudistest
-
-Kasutaja info programmis:
-
-* Nimi: Mati Maasikas
-* Kood: 384574389202
-* Kategooria: 010
-* Oskus: 
-* Kategooria: Sport
 
 
 
