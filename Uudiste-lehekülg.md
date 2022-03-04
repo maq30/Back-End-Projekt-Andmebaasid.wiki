@@ -3,6 +3,10 @@ Welcome to the Back-End-Projekt-Andmebaasid wiki!
 Team 7 Projekt Andmebaasid - Uudiste lehekülg
 Liikmed: Sander, Carlos, Gregor, Aavik, Markus, Jana
 
+## **Figma Wireframe: **
+
+https://www.figma.com/file/AA3zkQBrau8OYbA5lCWdVH/Uudised?node-id=0%3A1
+
 ## **Funktsioonid:**
 
 **Süsteemikasutajad - Registreerimata  kasutaja / Registreeritud kasutaja / Tellija / Autor / Admin**
@@ -29,7 +33,7 @@ Admin
 
 
 
-### Andmemudel:
+### Kasutajalugu (User Story):
 
 
 ![Andmemudel drawio (6)](https://user-images.githubusercontent.com/25648602/156565294-f6f5d046-2010-4ce0-8830-adc5eaf1cfad.png)
